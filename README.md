@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Mukund Timbadiya 👋
 
-<!--
-**Mukundtimbadiya20/Mukundtimbadiya20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm learning by building practical projects in **AI, machine learning, and Python**. I enjoy turning ideas into useful applications and exploring how data and AI can solve real-world problems.
 
-Here are some ideas to get you started:
+### What I'm exploring
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Python and machine learning
+- Generative AI, RAG, and vector databases
+- Data-driven apps with Streamlit
+
+### Featured projects
+
+- [AI Study Buddy](https://github.com/Mukundtimbadiya20/AI-Study-Buddy) — A study assistant built with RAG, ChromaDB, Sentence Transformers, Gemini, and Streamlit.
+- [InsightX-AI](https://github.com/Mukundtimbadiya20/Insightx-Ai) — Healthcare analytics and insight generation using Python, Pandas, and Streamlit.
+- [AirQuality-AI-IoT](https://github.com/Mukundtimbadiya20/AirQuality-AI-IoT) — Air quality prediction using IoT sensors and machine learning.
+- [TensorTonic Solutions](https://github.com/Mukundtimbadiya20/TensorTonic-Solutions) — My solutions to TensorTonic problems.
+
+### Tech I've used
+
+`Python` · `Machine Learning` · `RAG` · `ChromaDB` · `Streamlit` · `Pandas`
+
+Thanks for stopping by!
